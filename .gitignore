@@ -1,0 +1,13 @@
+/.vscode
+
+/go
+/gopath
+
+/cert.crt
+/cert.key
+
+/notfound
+/notfound.exe
+
+/notfound-linux-amd64.tar.xz
+/notfound-windows-amd64.tar.xz
